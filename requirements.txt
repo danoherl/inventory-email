@@ -14,7 +14,6 @@ gspread==6.2.1
 gspread-formatting==1.2.1
 httplib2==0.32.0
 idna==3.18
--e file:///Users/danoherlihy/Documents/Work/7pps/inventory-pps
 ipykernel==7.3.0
 ipython==9.16.1
 ipython-pygments-lexers==1.1.1
