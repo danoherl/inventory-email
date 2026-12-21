@@ -1,7 +1,7 @@
 from src.utils import get_gspread_client
 from datetime import datetime
-from gspread_formatting import get_conditional_format_rules
 import pandas as pd 
+import os
 
 def sheet_to_df(sheet):
     """Convert a Google worksheet into a pandas DataFrame."""
