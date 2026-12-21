@@ -28,9 +28,9 @@ jobs:
 
 
       - name: setup python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
-          python-version: '3.8' 
+          python-version: '3.14' 
         
       - name: install python packages 
         run: |
