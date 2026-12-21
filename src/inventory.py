@@ -11,7 +11,7 @@ load_dotenv()
 def get_links_from_sheet(sheet_name):
     """Retrieve two lists of stock from the inventory spreadsheet."""
     client = get_gspread_client()
-    sheet = client.open(sheet_name).sheet1
+    sheet = client.open(sheet_name).worksheet("INVENTORY")
     items_to_order = []
     wholesale_list = []
 

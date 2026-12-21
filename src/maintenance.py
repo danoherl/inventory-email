@@ -12,7 +12,7 @@ def sheet_to_df(sheet):
 def get_maintenance_df(sheet_name):
     """Retrieve maintenance spreadsheet data as a DataFrame."""
     client = get_gspread_client()
-    sheet = client.open(sheet_name).get_worksheet(1)
+    sheet = client.open(sheet_name).worksheet("MAINTENANCE")
 
     df = sheet_to_df(sheet)
     return df
