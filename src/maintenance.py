@@ -109,7 +109,7 @@ def prepare_mnt_email(sorted_tasks):
         + "\n\nAnd in the next month:\n\n"
         + format_tasks(next_month)
         + "\n\nPlease update dates once done in the spreadsheet:\n" 
-        # + os.getenv('SHEET_URL')
+        + os.getenv('SHEET_URL')
 
     )
     return body
