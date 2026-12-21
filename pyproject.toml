@@ -1,0 +1,26 @@
+[project]
+name = "inventory-pps"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "danoherl", email = "126787509+danoherl@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "google-auth>=2.56.3",
+    "google-auth-httplib2>=0.4.1",
+    "google-auth-oauthlib>=1.4.0",
+    "gspread>=6.2.1",
+    "gspread-formatting>=1.2.1",
+    "ipykernel>=7.3.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+inventory-pps = "inventory_pps:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
