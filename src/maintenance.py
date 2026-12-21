@@ -106,7 +106,7 @@ def prepare_mnt_email(sorted_tasks):
         + format_tasks(overdue)
         + "\n\nHere  are the tasks that need doing in the next 2 weeks:\n\n"
         + format_tasks(next_2_weeks)
-        + "\n\nAnd in the next month:"
+        + "\n\nAnd in the next month:\n\n"
         + format_tasks(next_month)
         + "\n\nPlease update dates once done in the spreadsheet:\n" 
         # + os.getenv('SHEET_URL')
