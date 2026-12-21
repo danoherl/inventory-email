@@ -4,8 +4,8 @@ run-name: Inventory email for this week.
 
 on: 
   workflow_dispatch:
-  #  schedule:
-  #    - cron: "0 5 * * 1"
+  schedule:
+    - cron: "0 7 * * 1"
 
 jobs: 
   send_email:
